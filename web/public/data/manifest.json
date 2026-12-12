@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T23:46:33Z",
+  "generated_at": "2026-12-12T22:31:12Z",
   "keyword_list_version": "1",
   "data_schema_version": 1,
-  "item_count": 257,
-  "climate_related_count": 5,
+  "item_count": 259,
+  "climate_related_count": 7,
   "per_source_counts": {
-    "trt_haber": 32,
+    "trt_haber": 34,
     "ntv": 20,
     "haberturk": 40,
     "anadolu_agency": 30,
