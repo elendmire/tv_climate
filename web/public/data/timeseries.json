@@ -2,47 +2,6 @@
   "data_schema_version": 1,
   "series": [
     {
-      "date": "2026-11-20",
-      "by_source": {
-        "cnnturk": {
-          "items": 35,
-          "climate": 0
-        },
-        "haberturk": {
-          "items": 40,
-          "climate": 2
-        },
-        "milliyet": {
-          "items": 20,
-          "climate": 2
-        },
-        "ahaber": {
-          "items": 40,
-          "climate": 2
-        },
-        "yenisafak": {
-          "items": 40,
-          "climate": 2
-        },
-        "anadolu_agency": {
-          "items": 30,
-          "climate": 7
-        },
-        "ntv": {
-          "items": 20,
-          "climate": 1
-        },
-        "trt_haber": {
-          "items": 30,
-          "climate": 11
-        }
-      },
-      "totals": {
-        "items": 255,
-        "climate": 27
-      }
-    },
-    {
       "date": "2026-11-21",
       "by_source": {
         "cnnturk": {
@@ -1230,8 +1189,49 @@
         "items": 260,
         "climate": 7
       }
+    },
+    {
+      "date": "2026-12-22",
+      "by_source": {
+        "cnnturk": {
+          "items": 35,
+          "climate": 0
+        },
+        "yenisafak": {
+          "items": 40,
+          "climate": 0
+        },
+        "ntv": {
+          "items": 20,
+          "climate": 0
+        },
+        "milliyet": {
+          "items": 20,
+          "climate": 3
+        },
+        "anadolu_agency": {
+          "items": 30,
+          "climate": 0
+        },
+        "ahaber": {
+          "items": 40,
+          "climate": 0
+        },
+        "haberturk": {
+          "items": 40,
+          "climate": 0
+        },
+        "trt_haber": {
+          "items": 35,
+          "climate": 5
+        }
+      },
+      "totals": {
+        "items": 260,
+        "climate": 8
+      }
     }
   ],
-  "updated_at": "2026-12-21T15:52:45Z",
+  "updated_at": "2026-12-22T14:25:53Z",
   "day_count": 30
 }
