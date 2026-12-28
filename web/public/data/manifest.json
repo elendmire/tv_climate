@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T13:43:38Z",
+  "generated_at": "2026-12-28T17:00:53Z",
   "keyword_list_version": "1",
   "data_schema_version": 1,
-  "item_count": 259,
-  "climate_related_count": 7,
+  "item_count": 242,
+  "climate_related_count": 6,
   "per_source_counts": {
     "trt_haber": 34,
     "ntv": 20,
     "haberturk": 40,
-    "anadolu_agency": 30,
+    "anadolu_agency": 13,
     "yenisafak": 40,
     "milliyet": 20,
     "ahaber": 40,
